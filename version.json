@@ -1,0 +1,13 @@
+{
+  "versionCode": 58,
+  "versionName": "1.57",
+  "apkUrl": "https://github.com/nawechyosri-sys/liveview-sat/releases/download/v1.57/LiveView-Sat-v1.57-public-universel.apk",
+  "size": 90362685,
+  "sha256": "208d99061604cbb5237f8706eba7a03cca49a0a5568831f9f7f8e6a654a57d0d",
+  "mirrorUrl": "",
+  "notes": {
+    "fr": "Première version avec les mises à jour intégrées.",
+    "en": "First version with built-in updates.",
+    "ar": "أول إصدار مع التحديثات المدمجة."
+  }
+}
