@@ -1,13 +1,13 @@
 {
-  "versionCode": 59,
-  "versionName": "1.58",
-  "apkUrl": "https://github.com/nawechyosri-sys/liveview-sat/releases/download/v1.58/LiveView-Sat-v1.58-public-universel.apk",
-  "size": 90362685,
-  "sha256": "fb0d91eb5eff2856ba61fa1ede7f351cd79583cdd16e8688982063e0f63e0e6b",
+  "versionCode": 84,
+  "versionName": "1.83",
+  "apkUrl": "https://github.com/nawechyosri-sys/liveview-sat/releases/download/v1.83/LiveView-Sat-v1.83-public-universel.apk",
+  "size": 90499553,
+  "sha256": "8ef038707d56b0a9081f519f0d70e2e18ad1593c9431e09c238184ef8c3f2ab0",
   "mirrorUrl": "",
   "notes": {
-    "fr": "Essai du système de mise à jour. Rien ne change dans l'application.",
-    "en": "Update system test. Nothing changes in the app.",
-    "ar": "تجربة نظام التحديث. لا يوجد أي تغيير في التطبيق."
+    "fr": "Nouveau : barre d'infos sur les photos (signal, fréquence, format, cryptage). Son externe en HD et SD, avec retard de l'image. MP4 des chaînes SD. Volume et luminosité au doigt en plein écran. 4K plus fluide. Arrêter et Quitter coupent bien le flux.",
+    "en": "New: info bar on photos (signal, frequency, format, encryption). External audio in HD and SD, with image delay. MP4 for SD channels. Swipe for volume and brightness in full screen. Smoother 4K. Stop and Quit now really stop the stream.",
+    "ar": "الجديد: شريط معلومات على الصور (الإشارة، التردد، الصيغة، التشفير). صوت خارجي لقنوات HD وSD مع تأخير الصورة. تحويل قنوات SD إلى MP4. التحكم بالصوت والإضاءة بالإصبع في ملء الشاشة. تشغيل 4K أكثر سلاسة. زرّا الإيقاف والخروج يوقفان البث فعلاً."
   }
 }
